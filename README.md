@@ -1,5 +1,12 @@
 # GDN engineering verification evidence — OC Labs
 
+## Free standalone GDN developer preview
+
+The separately released [GDN Phase One developer preview](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone) is available under Apache-2.0. Download the named source ZIP or Python wheel from its [release page](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/tag/v0.4.5rc11), read its security requirements, and optionally share [independent evaluation feedback](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/issues/1).
+
+The historical experiments below concern the GDN method and earlier implementation work, not independent validation of the standalone release. The developer preview is not for production use and is not a security sandbox.
+
+
 Public software verification evidence from **[Spotted Ridge Engineering by OC Labs](https://oc-labs.com.au/)**.
 
 - [Get a free bug assessment](https://oc-labs.com.au/?utm_source=github&utm_medium=referral&utm_campaign=engineering-evidence#start) — Bring one reproducible bug. An eligible tested fix costs A$19.99 if you choose to buy it.
