@@ -1,0 +1,58 @@
+name: GDN 018 single PR project suite
+on:
+  push:
+    branches: [trial/gdn018-469-project-suite]
+    paths: ['.github/workflows/gdn018-469-project-suite.yml']
+  workflow_call:
+    outputs:
+      candidate:
+        value: ${{ jobs.suite.outputs.candidate }}
+      baseline:
+        value: ${{ jobs.suite.outputs.baseline }}
+      candidate_tree:
+        value: ${{ jobs.suite.outputs.candidate_tree }}
+      base_tree:
+        value: ${{ jobs.suite.outputs.base_tree }}
+permissions:
+  contents: read
+jobs:
+  suite:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      candidate: ${{ steps.candidate.outputs.tally }}
+      baseline: ${{ steps.base.outputs.tally }}
+      candidate_tree: ${{ steps.checkout.outputs.candidate_tree }}
+      base_tree: ${{ steps.checkout.outputs.base_tree }}
+    steps:
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Get exact upstream objects
+        id: checkout
+        run: |
+          git init -q upstream
+          git -C upstream remote add origin https://github.com/Alir3z4/html2text.git
+          git -C upstream fetch --depth=1 origin 5cf85510a2498546d5b48ad1bf7d75b146aac591 5dc9d368511aca3581d789f8d20dc6a5e8f186c6
+          git -C upstream worktree add --detach ../base 5cf85510a2498546d5b48ad1bf7d75b146aac591
+          git -C upstream worktree add --detach ../candidate 5dc9d368511aca3581d789f8d20dc6a5e8f186c6
+          echo "base_tree=$(git -C base rev-parse HEAD^{tree})" >> "$GITHUB_OUTPUT"
+          echo "candidate_tree=$(git -C candidate rev-parse HEAD^{tree})" >> "$GITHUB_OUTPUT"
+      - name: Run the base project suite
+        id: base
+        working-directory: base
+        run: |
+          python -m venv "$RUNNER_TEMP/base-py"
+          "$RUNNER_TEMP/base-py/bin/pip" install --disable-pip-version-check pytest==8.4.2 -e .
+          "$RUNNER_TEMP/base-py/bin/python" -m pytest -q test | tee "$RUNNER_TEMP/base.log"
+          grep -Eq '^196 passed' "$RUNNER_TEMP/base.log"
+          echo 'tally=196' >> "$GITHUB_OUTPUT"
+      - name: Run the project suite including the proposed tests
+        id: candidate
+        working-directory: candidate
+        run: |
+          python -m venv "$RUNNER_TEMP/pr-py"
+          "$RUNNER_TEMP/pr-py/bin/pip" install --disable-pip-version-check pytest==8.4.2 -e .
+          "$RUNNER_TEMP/pr-py/bin/python" -m pytest -q test | tee "$RUNNER_TEMP/pr.log"
+          grep -Eq '^200 passed' "$RUNNER_TEMP/pr.log"
+          echo 'tally=200' >> "$GITHUB_OUTPUT"
