@@ -43,6 +43,14 @@ cases = [
     ("one-backslash", r"a \| b", r"a \| b"),
     ("two-backslashes", r"a \\| b", r"a \\| b"),
 ]
+def render(markdown):
+    if "--cmark-gfm" in sys.argv[1:]:
+        from cmarkgfm import github_flavored_markdown_to_html
+        return github_flavored_markdown_to_html(markdown)
+    return subprocess.run(["pandoc", "--from=gfm", "--to=html5"], input=markdown,
+                          text=True, capture_output=True, check=True).stdout
+
+
 failures = 0
 for padded in (False, True):
     for name, html, value in cases:
@@ -54,8 +62,7 @@ for padded in (False, True):
         h.body_width = 0
         h.pad_tables = padded
         md = h.handle(source)
-        rendered = subprocess.run(["pandoc", "--from=gfm", "--to=html5"],
-                                  input=md, text=True, capture_output=True, check=True).stdout
+        rendered = render(md)
         parsed = Rows()
         parsed.feed(rendered)
         expected = [[header, "note"], [value, last]]
