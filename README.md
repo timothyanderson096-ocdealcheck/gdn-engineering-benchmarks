@@ -1,5 +1,9 @@
 # GDN engineering verification evidence — OC Labs
 
+## Your tools. Your choice.
+
+GDN offers an additional, free and open-source verification option for AI-assisted development. You do not need to abandon your existing tools to evaluate it. Our aim is measurable improvement against defined internal baselines while preserving verification quality and human authority. We do not claim computational superiority over competing products without reproducible comparative evidence. External model providers may charge separately.
+
 ## Free standalone GDN developer preview
 
 The separately released [GDN Phase One developer preview](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone) is available under Apache-2.0. Download the named source ZIP or Python wheel from its [release page](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/tag/v0.4.5rc11), read its security requirements, and optionally share [independent evaluation feedback](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/issues/1).
