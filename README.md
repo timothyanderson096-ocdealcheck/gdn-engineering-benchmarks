@@ -10,6 +10,10 @@ Our offline folder-guided hybrid prototype reduced serialized request data by **
 
 These results compare against a simplified mock controller, not the released GDN engine or live AI inference. They do not establish total AI computational, financial, or end-to-end time savings. The 50% validated computational savings target remains open.
 
+### Illustrative future cost savings
+
+GDN Phase One remains free and open source. If future real-model testing establishes equivalent reductions in **billable computational cost**, at the observed hard-workload payload reduction of 59.44%, a comparable $1,000 computational workload would cost $405.60, representing $594.40 in potential savings. At the combined payload reduction of 59.35%, the analogous illustrative saving would be $593.50 per $1,000. These are conditional scenarios at unchanged workload and pricing, not measured savings, forecasts or guarantees. Request bytes do not directly determine inference costs; provider usage, output tokens, caching, verification and retries must also be measured. External provider charges may apply even though GDN is free.
+
 [Read the benchmark results, methodology and limitations](https://github.com/timothyanderson096-ocdealcheck/gdn-engineering-benchmarks/blob/main/evidence/2026-12-05-hybrid-v1-prototype.md).
 
 ## Free standalone GDN developer preview
