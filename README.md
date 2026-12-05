@@ -4,6 +4,14 @@
 
 GDN offers an additional, free and open-source verification option for AI-assisted development. You do not need to abandon your existing tools to evaluate it. Our aim is measurable improvement against defined internal baselines while preserving verification quality and human authority. We do not claim computational superiority over competing products without reproducible comparative evidence. External model providers may charge separately.
 
+## Hybrid V1 research update — 5 December 2026
+
+Our offline folder-guided hybrid prototype reduced serialized request data by **59.35% across 15 synthetic workloads**, reaching **59.44%** on the hard workload group. Local prototype CPU time fell **44.49%** overall; all 93 fixed-candidate fixture checks passed. The prototype retains separate creator/verifier routing and a human publication gate in its design.
+
+These results compare against a simplified mock controller, not the released GDN engine or live AI inference. They do not establish total AI computational, financial, or end-to-end time savings. The 50% validated computational savings target remains open.
+
+[Read the benchmark results, methodology and limitations](https://github.com/timothyanderson096-ocdealcheck/gdn-engineering-benchmarks/blob/main/evidence/2026-12-05-hybrid-v1-prototype.md).
+
 ## Free standalone GDN developer preview
 
 The separately released [GDN Phase One developer preview](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone) is available under Apache-2.0. Download the named source ZIP or Python wheel from its [release page](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/tag/v0.4.5rc11), read its security requirements, and optionally share [independent evaluation feedback](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/issues/1).
