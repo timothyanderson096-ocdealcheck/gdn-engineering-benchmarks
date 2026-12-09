@@ -4,6 +4,22 @@
 
 GDN offers an additional, free and open-source verification option for AI-assisted development. You do not need to abandon your existing tools to evaluate it. Our aim is measurable improvement against defined internal baselines while preserving verification quality and human authority. We do not claim computational superiority over competing products without reproducible comparative evidence. External model providers may charge separately.
 
+## GDN-A01 V20.7 research update — 9 December 2026
+
+**85.18% lower median process CPU time (6.75× speedup)** compared with pandas nlargest on a controlled top-100 selection workload over 273,280 image-derived rows. The array-first route used the existing V20.6 native kernel. The calibration recorded 270 correct measured output batches, 162 Python oracle cases, nine invalid-input rejections and two negative-control rejections.
+
+| Comparator / route | Median CPU time |
+| --- | ---: |
+| pandas nlargest | 7.155 ms |
+| Partition array comparator | 3.452 ms |
+| V20.6 existing | 2.024 ms |
+| V20.7 DataFrame | 1.550 ms |
+| V20.7 array-first auto | 1.061 ms |
+
+[Read the dated calibration report, environment and limitations](evidence/2026-12-09-gdn-a01-v20.7-calibration.md).
+
+These are internal single-host, workload-specific measurements, not independent validation, a general compute-saving guarantee or measured financial savings. The proprietary research implementation remains separate from the free GDN Phase One developer preview.
+
 ## Hybrid V1 research update — 5 December 2026
 
 Our offline folder-guided hybrid prototype reduced serialized request data by **59.35% across 15 synthetic workloads**, reaching **59.44%** on the hard workload group. Local prototype CPU time fell **44.49%** overall; all 93 fixed-candidate fixture checks passed. The prototype retains separate creator/verifier routing and a human publication gate in its design.
@@ -23,10 +39,7 @@ The separately released [GDN Phase One developer preview](https://github.com/tim
 The historical experiments below concern the GDN method and earlier implementation work, not independent validation of the standalone release. The developer preview is not for production use and is not a security sandbox.
 
 
-Public software verification evidence from **[Spotted Ridge Engineering by OC Labs](https://oc-labs.com.au/)**.
-
-- [Get a free bug assessment](https://oc-labs.com.au/?utm_source=github&utm_medium=referral&utm_campaign=engineering-evidence#start) — Bring one reproducible bug. An eligible tested fix costs A$19.99 if you choose to buy it.
-- [Request independent software verification](https://oc-labs.com.au/enquire/?package=single-issue&topic=software&utm_source=github&utm_medium=referral&utm_campaign=engineering-evidence) — From A$249 to check one agreed software behaviour and document the evidence.
+Public engineering verification evidence from **[OC Labs](https://oc-labs.com.au/)**.
 
 [50 public pull requests across 26 external repositories in one Brisbane day](evidence/2026-11-18-brisbane-pr-benchmark.md) · Inspect the fixes, daily-volume comparison, and all 50 pull requests.
 
@@ -44,7 +57,7 @@ All seven cases—including ties and the mutual failure—are available here wit
 
 **[See the accepted-engineering portfolio: major merged fixes in PX4, cantools, GPSDrivers and Micopay](evidence/UPSTREAM-CONTRIBUTIONS.md).** Each case links directly to the upstream pull request and names its tests, limitations and verified merge date. BYD work awaiting maintainer decisions is shown separately rather than counted as accepted.
 
-Latest accepted updates, checked 3 November 2026: **Home Assistant's daylight-saving scheduling correction** and **pynmea2 recovery and additional verification**, preserving Erfouni's original repair credit. The [dated portfolio snapshot](evidence/portfolio-snapshot-2026-11-03.json) records 104 external PRs across 49 repositories, including 33 merged; the detailed portfolio separates repairs, documentation, recovery work and pending contributions.
+Historical accepted updates, checked 3 November 2026: **Home Assistant's daylight-saving scheduling correction** and **pynmea2 recovery and additional verification**, preserving Erfouni's original repair credit. The [dated portfolio snapshot](evidence/portfolio-snapshot-2026-11-03.json) records 104 external PRs across 49 repositories, including 33 merged; the detailed portfolio separates repairs, documentation, recovery work and pending contributions.
 
 ## Current highlights and ongoing work
 
@@ -136,15 +149,14 @@ It contains no analytics, tracking, credentials, external services, or publishin
 - Exact active-agent time, serving model identifier, reasoning effort, token usage, and credit cost were unavailable.
 - This is not production certification, security certification, or proof of universal superiority.
 
-## Work with Spotted Ridge Engineering by OC Labs
+## Research collaboration with OC Labs
 
-Spotted Ridge Engineering is the software verification service from OC Labs, using the GDN verification method. **Bounded software checks start from A$249** for one agreed software claim, behaviour or proposed fix. Scope, price and delivery time are agreed before work begins.
+OC Labs welcomes independent evaluation of its computational and algorithmic optimisation research, including reproducibility and correctness testing under agreed scope.
 
-- [Explore software checks and the published offers](https://oc-labs.com.au/software-check/).
-- [Read how the GDN method works](https://oc-labs.com.au/gdn/).
-- [Enquire by email](mailto:tim@oc-labs.com.au?subject=Software%20verification%20enquiry%20from%20GitHub%20evidence).
+- [OC Labs website](https://oc-labs.com.au/).
+- [Research enquiries](mailto:tim@oc-labs.com.au).
 
-When enquiring, include the expected and observed behaviour, the repository or build version, and the decision that needs evidence. Do not post credentials or private customer data in public issues.
+Do not post credentials or private customer data in public issues.
 
 These public records document specific engineering work and controlled experiments. Their stated scope and limitations apply; open-source contributions do not imply a customer relationship or endorsement.
 
