@@ -55,6 +55,19 @@ All seven cases—including ties and the mutual failure—are available here wit
 
 ## Verified upstream contributions
 
+### Consolidated engineering portfolio — 10 December 2026
+
+The connected-account portfolio across Timothy Anderson, Spotted Ridge Engineering, OCDealCheck, OC Labs and GDN records **198 pull requests across 84 repositories, including 73 merges (65 external)**.
+
+| Scope | PRs | Merged | Open | Closed without merge | Repositories |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| External | 177 | 65 | 85 | 27 | 78 |
+| Owned / fork | 21 | 8 | 4 | 9 | 6 |
+| **Total** | **198** | **73** | **89** | **36** | **84** |
+
+[Inspect the dated aggregate snapshot and reconciliation method](evidence/portfolio-snapshot-2026-12-10.json). This is a historical, account-wide engineering record, not a GDN-only benchmark or a claim that all contributions used GDN. It includes work other than bug fixes; external merges do not imply endorsement or a commercial relationship. The connected account may see records unavailable to a public search. The earlier November snapshot is retained below.
+
+
 **[See the accepted-engineering portfolio: major merged fixes in PX4, cantools, GPSDrivers and Micopay](evidence/UPSTREAM-CONTRIBUTIONS.md).** Each case links directly to the upstream pull request and names its tests, limitations and verified merge date. BYD work awaiting maintainer decisions is shown separately rather than counted as accepted.
 
 Historical accepted updates, checked 3 November 2026: **Home Assistant's daylight-saving scheduling correction** and **pynmea2 recovery and additional verification**, preserving Erfouni's original repair credit. The [dated portfolio snapshot](evidence/portfolio-snapshot-2026-11-03.json) records 104 external PRs across 49 repositories, including 33 merged; the detailed portfolio separates repairs, documentation, recovery work and pending contributions.

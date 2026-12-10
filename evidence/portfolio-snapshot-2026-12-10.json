@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-10",
+  "timezone": "Australia/Brisbane",
+  "account": "timothyanderson096-ocdealcheck",
+  "scope": "Unique pull requests visible through the connected GitHub account's author search, including external repositories and repositories owned by that account (including forks). Historical reporting umbrella includes Timothy Anderson, Spotted Ridge Engineering, OCDealCheck, OC Labs and GDN; it does not establish GDN use for every PR.",
+  "source_search": "is:pr author:timothyanderson096-ocdealcheck",
+  "source_urls": [
+    "https://api.github.com/search/issues?q=is%3Apr%20author%3Atimothyanderson096-ocdealcheck&sort=created&order=asc&per_page=50&page=1",
+    "https://api.github.com/search/issues?q=is%3Apr%20author%3Atimothyanderson096-ocdealcheck&sort=created&order=asc&per_page=50&page=2",
+    "https://api.github.com/search/issues?q=is%3Apr%20author%3Atimothyanderson096-ocdealcheck&sort=created&order=asc&per_page=50&page=3",
+    "https://api.github.com/search/issues?q=is%3Apr%20author%3Atimothyanderson096-ocdealcheck&sort=created&order=asc&per_page=50&page=4"
+  ],
+  "pagination": {
+    "page_sizes": [
+      50,
+      50,
+      50,
+      48
+    ],
+    "search_total": 198,
+    "incomplete_results": false,
+    "duplicate_urls": 0,
+    "unclassified_records": 0
+  },
+  "counts": {
+    "consolidated": {
+      "prs": 198,
+      "merged": 73,
+      "open": 89,
+      "closed_without_merge": 36,
+      "repositories": 84
+    },
+    "external": {
+      "prs": 177,
+      "merged": 65,
+      "open": 85,
+      "closed_without_merge": 27,
+      "repositories": 78
+    },
+    "owned_or_fork": {
+      "prs": 21,
+      "merged": 8,
+      "open": 4,
+      "closed_without_merge": 9,
+      "repositories": 6
+    }
+  },
+  "classification": "Merged if PR metadata contains a merge timestamp; open if state is open; otherwise closed without merge. Group by base repository owner. Deduplicate by canonical PR URL. Distinct repository names are counted case-insensitively.",
+  "reconciliation": {
+    "known_search_index_discrepancy": "cantools #868 is merged according to direct PR metadata and individual search result merge timestamp despite omission from merged-qualifier search.",
+    "source": "https://github.com/cantools/cantools/pull/868"
+  },
+  "interpretation": "Account-wide portfolio, not a controlled GDN performance benchmark, unique bug count, commercial adoption, or endorsement. Includes documentation, features, drafts and other contributions. A public search may not reproduce totals for private or inaccessible records. This is a dated pre-publication snapshot, not a live counter. No individual private repository records are included."
+}
