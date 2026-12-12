@@ -8,6 +8,8 @@ For a separate software repair, GPT-6.3 Astra at Extra High produced a one-file 
 
 ## Algorithmic optimisation
 
+[<img src="GDN-Results-12-Dec-2026.png" width="520" alt="GDN-A01 C3 used less CPU than C2 on all five RGB inputs. CPU reduction ranged from 6.23% to 30.77% in the first run.">](GDN-Results-12-Dec-2026.png)
+
 Each input contains 273,280 RGB rows. We start with decoded data and finish with the selected table and sum, including original row positions and stable tie handling. Times below are the sums of five per-input medians, with equal weight for each input.
 
 | Warm RGB ranking | Run 1 | Run 2 |

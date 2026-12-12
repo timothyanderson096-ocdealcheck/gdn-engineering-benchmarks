@@ -8,7 +8,7 @@ GDN offers an additional, free and open-source verification option for AI-assist
 
 **GDN-A01 C3 used 24.94% less CPU than C2** across five warm top-100 RGB workloads. A same-host repeat saved **27.71%**. All 5,400 checked batch outputs matched. On a separate scripted repair, H07 used **53.38% less CPU** than RC11. These internal figures measure local software performance on the specified tasks.
 
-[Read the results and audit the raw timings](evidence/2026-12-12-gdn-astra/) · [Reproduce the python-tabulate repair](evidence/2026-12-12-gdn-astra/repair/) · [Check the RGB outputs](evidence/2026-12-12-gdn-astra/reference/)
+[Read the results and audit the raw timings](evidence/2026-12-12-gdn-astra/) · [Reproduce the python-tabulate repair](evidence/2026-12-12-gdn-astra/repair/) · [Check the RGB outputs](evidence/2026-12-12-gdn-astra/reference/) · [Results chart](evidence/2026-12-12-gdn-astra/GDN-Results-12-Dec-2026.png)
 
 ## GDN-A01 V20.7 research update — 9 December 2026
 
