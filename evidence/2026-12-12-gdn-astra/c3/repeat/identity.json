@@ -1,0 +1,40 @@
+{
+  "recorded_start_utc": "2026-12-12T04:14:44.282544+00:00",
+  "recorded_end_utc": "2026-12-12T04:15:16.006900+00:00",
+  "samples_sha256": "aaefe4c0f49756c164849a458643b73bae8d9bc84ca2b1c0f816b474e2dac0fc",
+  "cases": {
+    "china": {
+      "n": 273280,
+      "k": 100,
+      "input_sha256": "e701459344fd69797154c91add3bb5d70e5ed1a61d8bed889bab3a796104698d",
+      "output_sha256": "4a422dba04ae1ac2f141fcb96a8cedd466565c758dbe7bd4c2a4e0cec95e90bb"
+    },
+    "flower": {
+      "n": 273280,
+      "k": 100,
+      "input_sha256": "3202904ed246795bf616c66d7859cd7c6080eff736c6e38dc5cc62779742033f",
+      "output_sha256": "8b01a5b22a8410fe320e7551a0325afe61b440d175a0edf3909a62f21171a737"
+    },
+    "random": {
+      "n": 273280,
+      "k": 100,
+      "input_sha256": "9070a1c5183b7241d62779a73146f21b36974da1d742c7447c1cafdfa4752aa2",
+      "output_sha256": "006b37d044c66e94c6f7c023ae256c568075d09f156a1798e55466040c40190f"
+    },
+    "ties": {
+      "n": 273280,
+      "k": 100,
+      "input_sha256": "449072843e41d9b87c3949c3512ecb5ab12043d839bdc23647064b0410345ff0",
+      "output_sha256": "82b42d7216c1eead321f6c96e59a24d3d8e832b2cee8e82fa65a07405975864d"
+    },
+    "all_equal": {
+      "n": 273280,
+      "k": 100,
+      "input_sha256": "1982243406ade4122ab1a5c6409419202d9e1d9a48173a7098f7f6a91c3dc057",
+      "output_sha256": "5769b2892115550e76a56ee477040b002671c64db62c4fc8a17a6421c1838729"
+    }
+  },
+  "affinity": [
+    2
+  ]
+}

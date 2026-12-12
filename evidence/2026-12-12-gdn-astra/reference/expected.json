@@ -1,0 +1,27 @@
+{
+  "china": {
+    "input_sha256": "e701459344fd69797154c91add3bb5d70e5ed1a61d8bed889bab3a796104698d",
+    "table_sha256": "4b324d2b8908955f296c4a3dc1b75bc41d2af92593105730cbdc740bb99c8f3a",
+    "score_sum_hex": "0x1.8d6985532617cp+14"
+  },
+  "flower": {
+    "input_sha256": "3202904ed246795bf616c66d7859cd7c6080eff736c6e38dc5cc62779742033f",
+    "table_sha256": "0cffe37c07139830d44f0ead9d0408ae061c07e6808f566e69e348f06969c8bc",
+    "score_sum_hex": "0x1.56da75f6fd220p+14"
+  },
+  "random": {
+    "input_sha256": "9070a1c5183b7241d62779a73146f21b36974da1d742c7447c1cafdfa4752aa2",
+    "table_sha256": "ab61c4a062046c2ff569082126f383273e421913ff2cc1ee331864e30676add3",
+    "score_sum_hex": "0x1.86b2da5119cdfp+14"
+  },
+  "ties": {
+    "input_sha256": "449072843e41d9b87c3949c3512ecb5ab12043d839bdc23647064b0410345ff0",
+    "table_sha256": "532b3c00e6d1222d3410a28725665115384082cfa4040b3b1005ae5406ebd936",
+    "score_sum_hex": "0x1.2c00000000000p+8"
+  },
+  "all_equal": {
+    "input_sha256": "1982243406ade4122ab1a5c6409419202d9e1d9a48173a7098f7f6a91c3dc057",
+    "table_sha256": "116fe07f35f3d50f8a340a35fda9f0eb9f227cdd830f2240ceb942d085eae7a6",
+    "score_sum_hex": "0x1.8ce0000000000p+13"
+  }
+}

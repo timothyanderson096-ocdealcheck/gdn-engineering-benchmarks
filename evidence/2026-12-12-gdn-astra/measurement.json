@@ -1,0 +1,37 @@
+{
+  "engineering": {
+    "case": "RBS-001",
+    "suite_sha256": "756a34eee3d49568778eda6e5d6d6dfe5c2612fb5f60ebe07eba7082085f3742",
+    "source_sha256": "e1927c7eff65dc8fc2d91197f2e2e980cb72944fa98e86c0e51af7ca5d747798",
+    "candidate_sha256": "b0775379717fe058554ec259a0c38e4490e5bcce9bf4eeecefb14b340301356d",
+    "archived_observations_sha256": "3785b4ab6502adb5b9c686b7aedbb51b0c2f0e6ceac4944097da1aefe9bd0240",
+    "python": "3.13.5",
+    "host": "shared Linux x86-64"
+  },
+  "a01_c2": {
+    "recorded_at_utc": "2026-12-12T03:44:31.280185+00:00",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "affinity": [
+      1
+    ],
+    "calls_per_block": 3,
+    "seed": 20101020261210,
+    "checked_timed_batch_outputs": 2700,
+    "native_library_sha256": "8421141865b0b9ba149563d97a2f3f7294fb15b6597ca75869cbb592e3f7cd0c",
+    "internal_timing_record_sha256": "0553a43e826c6305ff300a40e2292a5f8b4702a3de6b180aa577374796640645",
+    "clock": "CPU from getrusage(RUSAGE_SELF), user plus system in microseconds. Elapsed time from perf_counter_ns.",
+    "methods_in_header_order": [
+      "v2010_direct",
+      "frozen_c1",
+      "c2_native_table",
+      "c2_portable_table",
+      "pandas_nlargest",
+      "numpy_partition_stable_ties"
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "recorded_start_utc": "2026-12-12T04:13:45.930296+00:00",
+  "recorded_end_utc": "2026-12-12T04:14:19.199382+00:00",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.8.0",
+  "os": "Linux",
+  "arch": "x86_64",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "affinity": [
+    2
+  ],
+  "os_threads": 1,
+  "python_threads": 1,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "pandas_copy_on_write": false,
+  "protocol_sha256": "6b16719ec6aac4981831137cb04c6fbb3d51a7293c6415eae7adc67169db99f0",
+  "frozen_files_sha256": "3fd0bbbb801f62225034f9f06edfe4472e56b4fe8ebd0cc155fd71a89c23d918",
+  "campaign": "GDN-A01 V20.10-C3 development candidate",
+  "method": "local, warm, equal-call RGB table comparison on one Linux host",
+  "process_cpu": "getrusage user plus system, rounded to microseconds",
+  "elapsed": "perf_counter_ns",
+  "postbuild": {
+    "tests_run": 29,
+    "failures": [],
+    "errors": [],
+    "skipped": [],
+    "scalar_oracle_configurations": {
+      "portable": 1706,
+      "native": 1706
+    },
+    "table_configurations_per_route": {
+      "portable": 21,
+      "native": 21,
+      "auto": 21
+    },
+    "table_copy_on_write_policies_exercised": [
+      false,
+      true
+    ]
+  },
+  "native_guard_runs": {
+    "normal": {
+      "mode": "guarded_correctness",
+      "checks": 564779,
+      "native_supported": true,
+      "guard_cases": 4362
+    },
+    "forced_unsupported": {
+      "mode": "forced_unsupported",
+      "checks": 32,
+      "native_supported": false
+    },
+    "asan_ubsan": {
+      "mode": "guarded_correctness",
+      "checks": 564779,
+      "native_supported": true,
+      "guard_cases": 4362
+    },
+    "exception_1": {
+      "mode": "exception_injection_1",
+      "checks": 37,
+      "native_supported": true
+    },
+    "exception_2": {
+      "mode": "exception_injection_2",
+      "checks": 37,
+      "native_supported": true
+    },
+    "exception_3": {
+      "mode": "exception_injection_3",
+      "checks": 37,
+      "native_supported": true
+    },
+    "unsafe_load_negative_control": {
+      "negative_control_rejected": true
+    }
+  },
+  "leak_detection": false,
+  "binary_sha256": {
+    "C2": "8421141865b0b9ba149563d97a2f3f7294fb15b6597ca75869cbb592e3f7cd0c",
+    "C3": "4ea55183ee5764f12634f97862f2e51ad78158b2810cb1f97d15e80c4e83062b",
+    "V20.10": "c22d13eff4b73a76a59ba2b4843f63c717c8918f25358e1b272cee5f45066f4c"
+  },
+  "C3_kernel_sha256": "1bb9345d1338e56f4b6cd9dc32e15a966ad1a018cfbfb91c76409eaa629e2bcc",
+  "timed_calls": 8100,
+  "last_outputs_checked_exactly": 2700,
+  "input_digests_unchanged": true,
+  "candidate_match_against_independent_scalar_reference": {
+    "status": "pass",
+    "results": {
+      "china": {
+        "input_sha256": "e701459344fd69797154c91add3bb5d70e5ed1a61d8bed889bab3a796104698d",
+        "table_sha256": "4b324d2b8908955f296c4a3dc1b75bc41d2af92593105730cbdc740bb99c8f3a",
+        "score_sum_hex": "0x1.8d6985532617cp+14"
+      },
+      "flower": {
+        "input_sha256": "3202904ed246795bf616c66d7859cd7c6080eff736c6e38dc5cc62779742033f",
+        "table_sha256": "0cffe37c07139830d44f0ead9d0408ae061c07e6808f566e69e348f06969c8bc",
+        "score_sum_hex": "0x1.56da75f6fd220p+14"
+      },
+      "random": {
+        "input_sha256": "9070a1c5183b7241d62779a73146f21b36974da1d742c7447c1cafdfa4752aa2",
+        "table_sha256": "ab61c4a062046c2ff569082126f383273e421913ff2cc1ee331864e30676add3",
+        "score_sum_hex": "0x1.86b2da5119cdfp+14"
+      },
+      "ties": {
+        "input_sha256": "449072843e41d9b87c3949c3512ecb5ab12043d839bdc23647064b0410345ff0",
+        "table_sha256": "532b3c00e6d1222d3410a28725665115384082cfa4040b3b1005ae5406ebd936",
+        "score_sum_hex": "0x1.2c00000000000p+8"
+      },
+      "all_equal": {
+        "input_sha256": "1982243406ade4122ab1a5c6409419202d9e1d9a48173a7098f7f6a91c3dc057",
+        "table_sha256": "116fe07f35f3d50f8a340a35fda9f0eb9f227cdd830f2240ceb942d085eae7a6",
+        "score_sum_hex": "0x1.8ce0000000000p+13"
+      }
+    },
+    "reference_sha256": "1a2b287c09220da6c2ce6b2ab209e1c29329cdf89c8697d32978ce8833666297",
+    "expected_sha256": "6fd255ea696d90d46a3c2b63a2f63d6e12ad73d0c8554d47f39e75352e32e9b3"
+  },
+  "original_uncompressed_long_form_csv_sha256": "2f52bdaa7d5fbc18ffb8879a76552ea07abf20f98970be2c7d97e8e1167ff8f8"
+}

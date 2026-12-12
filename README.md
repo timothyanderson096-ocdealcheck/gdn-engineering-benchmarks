@@ -4,6 +4,12 @@
 
 GDN offers an additional, free and open-source verification option for AI-assisted development. You do not need to abandon your existing tools to evaluate it. Our aim is measurable improvement against defined internal baselines while preserving verification quality and human authority. We do not claim computational superiority over competing products without reproducible comparative evidence. External model providers may charge separately.
 
+## 12 December 2026 · GDN results with GPT-6.3 Astra
+
+**GDN-A01 C3 used 24.94% less CPU than C2** across five warm top-100 RGB workloads. A same-host repeat saved **27.71%**. All 5,400 checked batch outputs matched. On a separate scripted repair, H07 used **53.38% less CPU** than RC11. These internal figures measure local software performance on the specified tasks.
+
+[Read the results and audit the raw timings](evidence/2026-12-12-gdn-astra/) · [Reproduce the python-tabulate repair](evidence/2026-12-12-gdn-astra/repair/) · [Check the RGB outputs](evidence/2026-12-12-gdn-astra/reference/)
+
 ## GDN-A01 V20.7 research update — 9 December 2026
 
 **85.18% lower median process CPU time (6.75× speedup)** compared with pandas nlargest on a controlled top-100 selection workload over 273,280 image-derived rows. The array-first route used the existing V20.6 native kernel. The calibration recorded 270 correct measured output batches, 162 Python oracle cases, nine invalid-input rejections and two negative-control rejections.

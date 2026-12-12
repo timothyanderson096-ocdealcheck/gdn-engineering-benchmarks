@@ -1,0 +1,46 @@
+{
+  "files": {
+    "GDN-Reference-Benchmark-Library-v1.0.zip": "756a34eee3d49568778eda6e5d6d6dfe5c2612fb5f60ebe07eba7082085f3742",
+    "GDN_Q04_Recipient_Startup_Trial.zip": "922d3b60419f286f7b210887e5125bc7cd2c37dc45f278f0603d31d03370fac4",
+    "GDN-Q04-evidence-backed-communication.zip": "65ab39f68a090d19829d79c74177b1c4f43d246402e9fc894d4c86055c4ad745",
+    "GDN-Raid03-H07-checkpoint.zip": "c4d7bada8df9675a284583c6e09b95662ecb27ee6aae2215731c92ea24be471c",
+    "run_case.py": "fc58a3108a7e3ae68ba660995748332729c377691be73ca9a0720141ac2b150c",
+    "pybind11-2.13.6-py3-none-any.whl": "237c41e29157b962835d356b370ededd57594a26d5894a795960f0047cb5caf5"
+  },
+  "fixtures": {
+    "01-gazebo": {
+      "fixture_profile_sha256": "d717e30285b672d1d0abab6455917cf34feb44ade9ac5295ab7274fe84bc27a6",
+      "check_sha256": "5b9fd90b5bc0910623a5153e8ea06424f885e154081d604bf5e3ebfd67f593ef",
+      "worker_sha256": "e3060f316437b4114a07030008c037e4c6fc452dff55a183d46197a1ae06c8b7",
+      "baseline_sha256": "c68c9ed6835864efcb6a922526dfd9313d0511566636db406f41cc08d4b75295",
+      "candidate_sha256": "5ddd047f47c0cd44b05c0c494e963be0ae5ff3a86cbf0ba08c38a3e50f60d24c",
+      "request_bytes": 17856
+    },
+    "07-canmatrix": {
+      "fixture_profile_sha256": "598f6f706484622df442f7874ef5b4ee1de441b6ab39eb54ce0a999d0d06d0bb",
+      "check_sha256": "492e12ec255e0c9d55f6f6d1f3132ba2fe32e10533a39a0fc13ad74cd637d593",
+      "worker_sha256": "e29de1d6b22933e1e2726077d49cc24039a30af9411cb7192418acb482062492",
+      "baseline_sha256": "b4a0c70d2714d60fdb59e3b13ccdac757caf6d83bf7bb4037ef6aa8d3de0d48f",
+      "candidate_sha256": "3e79b9cb885bd7d1befccfcc80354548dd2e79bea9a79a09b5616096052a327f",
+      "request_bytes": 20651
+    },
+    "09-pcan": {
+      "fixture_profile_sha256": "bedca6590278c9b3249928b8c01895faad6c9bfe6b8817514ac7016548989848",
+      "check_sha256": "0b012f6f65c6a0caaf2ae7284dde902ab3eb3025ff615033356aa9887c4aed52",
+      "worker_sha256": "e29de1d6b22933e1e2726077d49cc24039a30af9411cb7192418acb482062492",
+      "baseline_sha256": "b2f8bf106265139e07545f9d866ea09febf394bb6d250d6aa17db3f8a2fa7d05",
+      "candidate_sha256": "90911a9c2a7abfdad3861e535eb8cd7068257fd15914b9052846d7720eec0706",
+      "request_bytes": 10737
+    }
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "os": "Linux x86_64",
+    "cpu": "Intel Xeon Platinum 8573C",
+    "affinity": [
+      3
+    ],
+    "compiler": "g++ 14.2.0",
+    "pybind11": "2.13.6"
+  }
+}

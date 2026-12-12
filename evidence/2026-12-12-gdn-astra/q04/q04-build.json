@@ -1,0 +1,9 @@
+{
+  "build_wall_s": 3.871539228000074,
+  "pch_bytes": 100143948,
+  "pch_sha256": "7e4e70ced968e7db285e210b042074c36909d9a9b786832972b312b4782fb540",
+  "compiler_cpu_s": 3.614804,
+  "wrapper_cpu_s": 0.0028059760000000017,
+  "outer_cpu_s": 0.195090875,
+  "build_cpu_s": 3.812700851
+}

@@ -1,0 +1,28 @@
+diff --git baseline/tabulate/__init__.py candidate/tabulate/__init__.py
+index 12a2950..2092d8c 100644
+--- baseline/tabulate/__init__.py
++++ candidate/tabulate/__init__.py
+@@ -2666,13 +2666,22 @@ def _format_table(
+             or fmt.lineabove
+             or Line("", "", "", "")
+         )
++        # Alignments correspond to data rows only, before separators were reinserted.
++        data_alignments = iter(rowaligns)
+         for row in rows:
+             # test to see if either the 1st column or the 2nd column (account for showindex) has
+             # the SEPARATING_LINE flag
+             if _is_separating_line(row):
+                 _append_line(lines, padded_widths, colaligns, separating_line)
+             else:
+-                append_row(lines, pad_row(row, pad), padded_widths, colaligns, fmt.datarow)
++                append_row(
++                    lines,
++                    pad_row(row, pad),
++                    padded_widths,
++                    colaligns,
++                    fmt.datarow,
++                    rowalign=next(data_alignments, None),
++                )
+ 
+     if fmt.linebelow and "linebelow" not in hidden:
+         _append_line(lines, padded_widths, colaligns, fmt.linebelow)
